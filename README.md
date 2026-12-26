@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @IHEARTJ1407B
-- 👀 I’m interested in ASTROPHYSICS!!! As well music XD
-- 🌱 I’m currently learning more about how to program in Python and C++ with a focus in physics simulation!
-- 💞️ I’m looking to collaborate with my friends on anything that has to do with solving problems! :)
+- 👋 Hi, I’m Diego
+- 👀 Astronomy-Physics Undergraduate @ UVA (Go Hoos!)
 - 📫 How to reach me diego.a.go@outlook.com
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: Uhhh did you know that Australia is wider than the moon? 
+- ⚡ Fun fact: Australia is wider than the Moon! 🇦🇺🌕
 
 <!---
 IHEARTJ1407B/IHEARTJ1407B is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
